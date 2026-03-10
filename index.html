@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Si Anabul</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background-color: #f0f8ff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+            max-width: 400px;
+            text-align: center;
+        }
+        .deskripsi {
+            color: #555;
+            line-height: 1.6;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1 style="color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px;">
+            Halo, Kami Kembar Tiga!
+        </h1>
+
+        <img src="babycat.jpeg" alt="Tiga Anak Kucing Lucu" style="border-radius: 10px; width: 100%;">
+
+        <p class="deskripsi">
+            <strong>Deskripsi Gambar:</strong><br>
+           "Halo, namaku Caca, Cucu, dan Coco. Kami sebenarnya terlahir sebagai kembar empat, 
+           namun sayangnya satu saudara kami sudah lebih dulu pergi meninggalkan kami. 
+           Meskipun sekarang hanya tinggal bertiga, kami tetap menjadi anak-anak kesayangan dari 
+           ibu kami yang hebat bernama Hely. Kami bertiga memiliki bulu abu-abu yang mirip dan sangat
+        suka tidur berdempetan seperti ini untuk saling menghangatkan. Walaupun saudara kami yang satu sudah tidak ada, kami berjanji akan tumbuh menjadi kucing yang sehat, kuat, dan selalu ceria untuk menemani hari-hari kalian dengan tingkah lucu kami."
+        </p>
+
+       <button id="tombolSapa" style="background-color: #ff7675; color: white; border: none; padding: 12px 25px; border-radius: 25px; cursor: pointer; font-weight: bold;">
+    Coba di click ❤️
+</button>
+
+<div id="pesanMuncul" style="margin-top: 15px; font-weight: bold; color: #d63031;"></div>
+    </div>
+    
+<script>
+    // 1. Cari tombolnya berdasarkan ID
+    const tombol = document.getElementById('tombolSapa');
+    // 2. Cari tempat munculnya pesan
+    const wadahPesan = document.getElementById('pesanMuncul');
+
+    // 3. Beri instruksi: "Kalau tombol diklik, lakukan ini"
+    tombol.addEventListener('click', function() {
+        wadahPesan.innerHTML = "🐾 Meow! Caca, Cucu, dan Coco sangat senang disapa! Hely juga menitipkan salam untukmu.";
+        
+        // Bonus: Ganti warna tombol setelah diklik
+        tombol.style.backgroundColor = "#2d3436";
+        tombol.innerText = "Sudah Disapa";
+    });
+</script>
+</body>
+</html>
